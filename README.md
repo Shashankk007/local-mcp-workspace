@@ -39,7 +39,19 @@ cd local-workflow-automation-mcp
 
 ## Integration with Claude
 
-To integrate the Local Workflow Automation MCP server with Claude, add the following to your `claude_desktop_config.json` file:
+### Quick Install (Recommended)
+
+The easiest way to install this MCP server in Claude Desktop is using the FastMCP command:
+
+```sh
+fastmcp install claude-desktop main.py
+```
+
+This command automatically configures the server in your Claude Desktop configuration.
+
+### Manual Installation
+
+Alternatively, you can manually add the following to your `claude_desktop_config.json` file:
 
 ```json
 {
